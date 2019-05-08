@@ -1,0 +1,19 @@
+**Note** This is a work in progress.
+- [ ] Read waffle story and all comments (also any related stories)
+- [ ] Pull branch and start the rails server against that branch
+- [ ] Exercise the changed code in the UI
+- [ ] Run all rspec tests with external services blocked (all rspec tests should use stubs and not connect to external services)
+  - In ```spec/spec_helper.rb```, comment out this statement: ```WebMock.allow_net_connect!```
+- [ ] Review code changes in github
+- [ ] Review code changes *in context* - in your editor; look for:
+  - Consistency of style
+  - Code that convoluted, unclear
+  - Code that needs a comment 1) in order to prevent misunderstanding of the developer's intent, or 2) that implements business rule logic that is not obvious nor necessarily known by all developers.
+  - Method return values should be explained in a comment if not fairly obvious. For example, this comment explains the return value of a method that would require significant code review to understand otherwise:
+  ```
+TBD
+  ```
+  - Code that would be better if refactored, e.g. into a helper method
+  - Code that is unneeded because there is a utility/helper method available
+- [ ] Confirm sufficient acceptance test coverage
+- [ ] Confirm sufficient rspec test coverage
