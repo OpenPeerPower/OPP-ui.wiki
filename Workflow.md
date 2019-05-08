@@ -43,7 +43,7 @@ $ git push origin
 
 Head over to your repository on GitHub and move to your feature branch. 
 Your should see a green button `Compare & pull-request`. Click it then on the new page verify:
-- The `base fork` should be `OpenPeerPowerAgileVentures/OPP_ui` 
+- The `base fork` should be `OpenPeerPower/OPP_ui` 
 - `base: develop`
 - `head fork: <your-github-username>/OPP_ui`
 - `compare: <your-feature-branch>`
